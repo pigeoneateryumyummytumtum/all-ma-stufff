@@ -1,8 +1,8 @@
 
-SIMPLEWARE:
+SIMPLEWARE:  4.07x version
 loadstring(game:HttpGet("https://raw.githubusercontent.com/easy23113/test/refs/heads/main/test.lua"))()
 
-ATLAS DEMO:
+ATLAS DEMO: evidence version(for easy,med,hard and nightmare)
 loadstring(game:HttpGet("https://raw.githubusercontent.com/pigeoneateryumyummytumtum/repulse/refs/heads/main/replustioomn"))()
 
 THIS IS THE !! AUTO FARM !!:
